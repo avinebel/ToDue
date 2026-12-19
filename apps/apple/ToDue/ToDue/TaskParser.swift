@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import FirebaseFunctions
 
 struct ParsedTask {
     var title: String
@@ -58,5 +59,54 @@ struct LocalTaskParser: TaskParser {
         return cal.nextDate(after: cal.startOfDay(for: Date()),
                             matching: comps,
                             matchingPolicy: .nextTime)
+    }
+}
+
+struct RemoteTaskParser: TaskParser {
+    var categories = ["Homework", "Chores", "Work", "Errands", "Personal", "Health", "General"]
+
+    func parse(_ text: String) async throws -> ParsedTask {
+        let dayFormatter = DateFormatter()
+        dayFormatter.locale = Locale(identifier: "en_US_POSIX")
+        dayFormatter.calendar = Calendar.current
+        dayFormatter.timeZone = .current
+        dayFormatter.dateFormat = "yyyy-MM-dd"
+
+        let callable = Functions.functions().httpsCallable("parseTask")
+        let result = try await callable.call([
+            "text": text,
+            "categories": categories,
+            "today": dayFormatter.string(from: Date())
+        ])
+
+        guard let dict = result.data as? [String: Any],
+              let title = dict["title"] as? String,
+              let category = dict["category"] as? String else {
+            throw URLError(.cannotParseResponse)
+        }
+
+        var due: Date? = nil
+        if let dateString = dict["dueDate"] as? String {
+            due = dayFormatter.date(from: dateString)
+            if let due0 = due, let time = dict["time"] as? String {
+                let parts = time.split(separator: ":").compactMap { Int($0) }
+                if parts.count == 2 {
+                    due = Calendar.current.date(bySettingHour: parts[0], minute: parts[1],
+                                                second: 0, of: due0)
+                }
+            }
+        }
+        return ParsedTask(title: title, category: category, dueDate: due)
+    }
+}
+
+/// Tries the AI parser first, and falls back to the local one if it fails (offline, errors).
+struct FallbackTaskParser: TaskParser {
+    let primary: TaskParser
+    let fallback: TaskParser
+
+    func parse(_ text: String) async throws -> ParsedTask {
+        do { return try await primary.parse(text) }
+        catch { return try await fallback.parse(text) }
     }
 }

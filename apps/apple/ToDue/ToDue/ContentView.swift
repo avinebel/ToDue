@@ -12,8 +12,7 @@ struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Query(sort: \TodoItem.createdAt, order: .reverse) private var items: [TodoItem]
     @State private var input = ""
-    private let parser: TaskParser = LocalTaskParser()
-
+    private let parser: TaskParser = FallbackTaskParser(primary: RemoteTaskParser(), fallback: LocalTaskParser())
     var body: some View {
         NavigationStack {
             List {
