@@ -1,0 +1,182 @@
+[debug] [2026-12-19T22:59:52.965Z] ----------------------------------------------------------------------
+[debug] [2026-12-19T22:59:52.970Z] Command:       /usr/local/bin/firebase /Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/bin/firebase emulators:start --only functions
+[debug] [2026-12-19T22:59:52.970Z] CLI Version:   16.0.1
+[debug] [2026-12-19T22:59:52.970Z] Platform:      darwin
+[debug] [2026-12-19T22:59:52.970Z] Node Version:  v24.22.1
+[debug] [2026-12-19T22:59:52.970Z] Detected Agent: unknown
+[debug] [2026-12-19T22:59:52.971Z] Time:          Sat Dec 19 2026 17:59:52 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-19T22:59:52.973Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-19T22:59:54.107Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-19T22:59:54.112Z] > authorizing via signed-in user (nebel2007@gmail.com)
+[info] i  emulators: Starting emulators: functions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions"}}
+[debug] [2026-12-19T22:59:55.019Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-19T22:59:55.020Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-12-19T22:59:55.031Z] Write emulator hub locator at /var/folders/7s/y7p4dcm16mx3hx46m3bg40sh0000gn/T/hub-todue-f3cf5.json
+[debug] [2026-12-19T22:59:55.902Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-19T22:59:55.903Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-19T22:59:55.903Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-19T22:59:55.903Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] ⚠  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-12-19T22:59:58.934Z] defaultcredentials: writing to file /Users/avinebel/.config/firebase/nebel2007_gmail_com_application_default_credentials.json
+[debug] [2026-12-19T22:59:58.945Z] Setting GAC to /Users/avinebel/.config/firebase/nebel2007_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to /Users/avinebel/.config/firebase/nebel2007_gmail_com_application_default_credentials.json"}}
+[debug] [2026-12-19T22:59:58.946Z] Checked if tokens are valid: true, expires at: 1797724510576
+[debug] [2026-12-19T22:59:58.946Z] Checked if tokens are valid: true, expires at: 1797724510576
+[debug] [2026-12-19T22:59:58.948Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/todue-f3cf5/adminSdkConfig [none]
+[debug] [2026-12-19T22:59:58.948Z] >>> [apiv2][(partial)header] GET https://firebase.googleapis.com/v1beta1/projects/todue-f3cf5/adminSdkConfig  x-goog-user-project=todue-f3cf5
+[debug] [2026-12-19T22:59:59.320Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/todue-f3cf5/adminSdkConfig 200
+[debug] [2026-12-19T22:59:59.320Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/todue-f3cf5/adminSdkConfig {"projectId":"todue-f3cf5","storageBucket":"todue-f3cf5.firebasestorage.app"}
+[info] i  functions: Watching "/Users/avinebel/ToDue/functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"/Users/avinebel/ToDue/functions\" for Cloud Functions..."}}
+[debug] [2026-12-19T22:59:59.362Z] Validating nodejs source
+[debug] [2026-12-19T22:59:59.372Z] checkFunctionsSDKVersion was unable to fetch information from NPM Error: spawnSync npm ENOEXEC
+    at Object.spawnSync (node:internal/child_process:1191:20)
+    at Object.spawnSync (node:child_process:929:24)
+    at Object.spawnSync (pkg/prelude/bootstrap.js:2656:31)
+    at spawn.spawnSync [as sync] (/Users/avinebel/.cache/firebase/tools/lib/node_modules/cross-spawn/index.js:26:23)
+    at Object.getLatestSDKVersion (/Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/deploy/functions/runtimes/node/versioning.js:57:25)
+    at Object.checkFunctionsSDKVersion (/Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/deploy/functions/runtimes/node/versioning.js:79:32)
+    at Delegate.validate (/Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/deploy/functions/runtimes/node/index.js:112:20)
+    at FunctionsEmulator.discoverTriggers (/Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/emulator/functionsEmulator.js:442:35)
+    at async FunctionsEmulator.loadTriggers (/Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/emulator/functionsEmulator.js:497:34)
+    at async FunctionsEmulator.connect (/Users/avinebel/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/emulator/functionsEmulator.js:366:13)
+[debug] [2026-12-19T22:59:59.373Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0",
+    "typescript": "^6.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-19T22:59:59.373Z] Building nodejs source
+[debug] [2026-12-19T22:59:59.373Z] Failed to find version of module node: reached end of search path /Users/avinebel/ToDue/functions/node_modules
+[info] ✔  functions: Using node@24 from host. 
+[debug] [2026-12-19T22:59:59.377Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-19T22:59:59.387Z] Found firebase-functions binary at '/Users/avinebel/ToDue/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8118
+
+[debug] [2026-12-19T23:00:00.515Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"parseTask":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"secretEnvironmentVariables":[{"key":"GEMINI_API_KEY"}],"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"parseTask"}},"params":[{"type":"secret","name":"GEMINI_API_KEY"}],"extensions":{},"requiredAPIs":[]}
+[info] ✔  functions: Loaded functions definitions from source: parseTask. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: parseTask."}}
+[info] ✔  functions[us-central1-parseTask]: http function initialized (http://127.0.0.1:5001/todue-f3cf5/us-central1/parseTask). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/todue-f3cf5/us-central1/parseTask)."}}
+[debug] [2026-12-19T23:00:03.639Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌───────────┬────────────────┬─────────────────────────────────┐
+│ Emulator  │ Host:Port      │ View in Emulator UI             │
+├───────────┼────────────────┼─────────────────────────────────┤
+│ Functions │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions │
+└───────────┴────────────────┴─────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-12-19T23:00:06.948Z] [work-queue] {"queuedWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:06.947Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:06.948Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:06.947Z"],"workRunningCount":1}
+[debug] [2026-12-19T23:00:06.949Z] Accepted request POST /todue-f3cf5/us-central1/parseTask --> us-central1-parseTask
+[debug] [2026-12-19T23:00:06.951Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-19T23:00:06.952Z] [functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/"}}
+[debug] [2026-12-19T23:00:06.958Z] [worker-pool] addWorker(us-central1-parseTask) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] addWorker(us-central1-parseTask)"}}
+[debug] [2026-12-19T23:00:06.959Z] [worker-pool] Adding worker with key us-central1-parseTask, total=1 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Adding worker with key us-central1-parseTask, total=1"}}
+[debug] [2026-12-19T23:00:08.644Z] [runtime-status] [39043] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"/Users/avinebel/ToDue/functions/node_modules/firebase-admin/lib/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"/Users/avinebel/ToDue/functions/node_modules/firebase-admin/lib/index.js\"}"}}
+[debug] [2026-12-19T23:00:08.645Z] [runtime-status] [39043] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"/Users/avinebel/ToDue/functions/node_modules/firebase-functions/lib/v2/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"/Users/avinebel/ToDue/functions/node_modules/firebase-functions/lib/v2/index.js\"}"}}
+[debug] [2026-12-19T23:00:08.646Z] [runtime-status] [39043] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}] {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Outgoing network have been stubbed. [{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"net\",\"status\":\"mocked\"}]"}}
+[debug] [2026-12-19T23:00:08.646Z] [runtime-status] [39043] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"/Users/avinebel/ToDue/functions/node_modules/firebase-functions/lib/v2/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"/Users/avinebel/ToDue/functions/node_modules/firebase-functions/lib/v2/index.js\"}"}}
+[debug] [2026-12-19T23:00:08.647Z] [runtime-status] [39043] Detected firebase-functions v7+, skipping legacy stubs. {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Detected firebase-functions v7+, skipping legacy stubs."}}
+[debug] [2026-12-19T23:00:08.647Z] [runtime-status] [39043] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"/Users/avinebel/ToDue/functions/node_modules/firebase-admin/lib/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"/Users/avinebel/ToDue/functions/node_modules/firebase-admin/lib/index.js\"}"}}
+[debug] [2026-12-19T23:00:08.689Z] [runtime-status] [39043] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"/Users/avinebel/ToDue/functions/node_modules/firebase-functions/lib/v2/index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"/Users/avinebel/ToDue/functions/node_modules/firebase-functions/lib/v2/index.js\"}"}}
+[debug] [2026-12-19T23:00:08.921Z] [runtime-status] [39043] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.10.0","resolution":"/Users/avinebel/ToDue/functions/node_modules/firebase-admin/lib/index.js"}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] firebase-admin has been stubbed. {\"adminResolution\":{\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"/Users/avinebel/ToDue/functions/node_modules/firebase-admin/lib/index.js\"}}"}}
+[debug] [2026-12-19T23:00:08.958Z] [runtime-status] [39043] Functions runtime initialized. {"cwd":"/Users/avinebel/ToDue/functions","node_version":"24.22.1"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Functions runtime initialized. {\"cwd\":\"/Users/avinebel/ToDue/functions\",\"node_version\":\"24.22.1\"}"}}
+[debug] [2026-12-19T23:00:08.961Z] [runtime-status] [39043] Listening to port: /var/folders/7s/y7p4dcm16mx3hx46m3bg40sh0000gn/T/fire_emu_fdae52aab99fa5f9.sock {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[runtime-status] [39043] Listening to port: /var/folders/7s/y7p4dcm16mx3hx46m3bg40sh0000gn/T/fire_emu_fdae52aab99fa5f9.sock"}}
+[debug] [2026-12-19T23:00:09.010Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE"}}
+[debug] [2026-12-19T23:00:09.011Z] [worker-pool] submitRequest(triggerId=us-central1-parseTask) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-parseTask)"}}
+[info] i  functions: Beginning execution of "us-central1-parseTask" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Beginning execution of \"us-central1-parseTask\""}}
+[debug] [2026-12-19T23:00:09.011Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"MISSING\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-19T23:00:09.996Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-parseTask" in 985.055583ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finished \"us-central1-parseTask\" in 985.055583ms"}}
+[debug] [2026-12-19T23:00:09.998Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE"}}
+[debug] [2026-12-19T23:00:09.998Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-19T23:00:09.998Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-19T23:00:09.998Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:10.005Z] [work-queue] {"queuedWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:10.005Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:10.005Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:10.005Z"],"workRunningCount":1}
+[debug] [2026-12-19T23:00:10.005Z] Accepted request POST /todue-f3cf5/us-central1/parseTask --> us-central1-parseTask
+[debug] [2026-12-19T23:00:10.006Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-19T23:00:10.006Z] [functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/"}}
+[debug] [2026-12-19T23:00:10.007Z] [worker-pool] submitRequest(triggerId=us-central1-parseTask) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-parseTask)"}}
+[info] i  functions: Beginning execution of "us-central1-parseTask" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Beginning execution of \"us-central1-parseTask\""}}
+[debug] [2026-12-19T23:00:10.007Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"MISSING\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-19T23:00:10.983Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-parseTask" in 976.918542ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finished \"us-central1-parseTask\" in 976.918542ms"}}
+[debug] [2026-12-19T23:00:10.984Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE"}}
+[debug] [2026-12-19T23:00:10.984Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-19T23:00:10.984Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-19T23:00:10.984Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:10.987Z] [work-queue] {"queuedWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:10.987Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:10.987Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:10.987Z"],"workRunningCount":1}
+[debug] [2026-12-19T23:00:10.987Z] Accepted request POST /todue-f3cf5/us-central1/parseTask --> us-central1-parseTask
+[debug] [2026-12-19T23:00:10.988Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-19T23:00:10.988Z] [functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/"}}
+[debug] [2026-12-19T23:00:10.989Z] [worker-pool] submitRequest(triggerId=us-central1-parseTask) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-parseTask)"}}
+[info] i  functions: Beginning execution of "us-central1-parseTask" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Beginning execution of \"us-central1-parseTask\""}}
+[debug] [2026-12-19T23:00:10.989Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"MISSING\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-19T23:00:11.594Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-parseTask" in 606.9065ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finished \"us-central1-parseTask\" in 606.9065ms"}}
+[debug] [2026-12-19T23:00:11.596Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE"}}
+[debug] [2026-12-19T23:00:11.596Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-19T23:00:11.596Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-19T23:00:11.597Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:11.600Z] [work-queue] {"queuedWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:11.600Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:11.601Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:11.600Z"],"workRunningCount":1}
+[debug] [2026-12-19T23:00:11.602Z] Accepted request POST /todue-f3cf5/us-central1/parseTask --> us-central1-parseTask
+[debug] [2026-12-19T23:00:11.608Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-19T23:00:11.608Z] [functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/"}}
+[debug] [2026-12-19T23:00:11.609Z] [worker-pool] submitRequest(triggerId=us-central1-parseTask) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-parseTask)"}}
+[info] i  functions: Beginning execution of "us-central1-parseTask" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Beginning execution of \"us-central1-parseTask\""}}
+[debug] [2026-12-19T23:00:11.609Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"MISSING\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-19T23:00:12.428Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-parseTask" in 824.115041ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finished \"us-central1-parseTask\" in 824.115041ms"}}
+[debug] [2026-12-19T23:00:12.435Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE"}}
+[debug] [2026-12-19T23:00:12.435Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-19T23:00:12.435Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-19T23:00:12.436Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:12.444Z] [work-queue] {"queuedWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:12.444Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-19T23:00:12.444Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/todue-f3cf5/us-central1/parseTask-2026-12-19T23:00:12.444Z"],"workRunningCount":1}
+[debug] [2026-12-19T23:00:12.444Z] Accepted request POST /todue-f3cf5/us-central1/parseTask --> us-central1-parseTask
+[debug] [2026-12-19T23:00:12.459Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-19T23:00:12.460Z] [functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/todue-f3cf5/us-central1/parseTask, mapping to path=/"}}
+[debug] [2026-12-19T23:00:12.460Z] [worker-pool] submitRequest(triggerId=us-central1-parseTask) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-parseTask)"}}
+[info] i  functions: Beginning execution of "us-central1-parseTask" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Beginning execution of \"us-central1-parseTask\""}}
+[debug] [2026-12-19T23:00:12.460Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"MISSING"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"MISSING\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-19T23:00:13.333Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-parseTask" in 873.627958ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finished \"us-central1-parseTask\" in 873.627958ms"}}
+[debug] [2026-12-19T23:00:13.336Z] [worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"[worker-us-central1-parseTask-24fdc53d-e919-413f-a013-0714b8aae05a]: IDLE"}}
+[debug] [2026-12-19T23:00:13.336Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-19T23:00:13.336Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-parseTask"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-19T23:00:13.336Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}

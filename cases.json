@@ -1,0 +1,7 @@
+[
+  { "input": "english hw wed", "category": "Homework", "kind": "weekday" },
+  { "input": "tmrw call mom", "category": "Personal", "kind": "in_days" },
+  { "input": "laundry sat 5pm", "category": "Chores", "kind": "weekday" },
+  { "input": "essay in 2 weeks", "category": "Homework", "kind": "in_days" },
+  { "input": "buy milk", "category": "Errands", "kind": "none" }
+]
