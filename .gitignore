@@ -1,0 +1,17 @@
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.build/
+
+# macOS
+.DS_Store
+
+# Node / web (for later)
+node_modules/
+dist/
+
+# Secrets - never commit these
+.env
+.env.*
+supabase/.temp/
